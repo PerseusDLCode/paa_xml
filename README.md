@@ -30,3 +30,4 @@ The licence covers the records and image descriptions here, not the images thems
 
 Some records quote published catalogues (in `essay_text`: Caskey and Beazley, Moon, Buitron-Oliver, Shapiro, Williams). The rights in that quoted text are a separate question.
 
+The code in tools/ is under the MIT License; see tools/LICENSE.
